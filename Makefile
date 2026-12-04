@@ -12,10 +12,10 @@ ${ARCHIVE}: ${MATERIAL_DIR}
 
 ${MATERIAL_DIR}: ${SUB_DIRECTORIES} ${REFERENCE}
 	mkdir -p $@
-	cp -rf resources/material/* $@/
+	cp -rf resources/material/.?* $@/
 	cp -rf workshop/guide/book $@/guide
 	mkdir -p $@/example
-	cp -rf workshop/example/* $@/example
+	cp -rf workshop/example/.?* $@/example
 	cp -rf presentation $@/presentation
 
 ${SUB_DIRECTORIES}:
@@ -26,7 +26,7 @@ ${WEBPAGE_DIR}: ${MATERIAL_DIR} ${ARCHIVE}
 	echo "<meta http-equiv=refresh content=0;url=guide/index.html>" > $@/index.html
 	cp -rf $</guide $@/guide
 	cp -rf $</presentation $@/presentation
-	cp resources/public/* $@/
+	cp -rf resources/public/.?* $@/
 
 docs/workshop: ${WEBPAGE_DIR}
 	mkdir -p $@

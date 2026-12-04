@@ -1,4 +1,4 @@
-# Workshop
+# 99 Variations on FizzBuzz
 
 [Title](./title.md)
 [What to expect](./expectations.md)
