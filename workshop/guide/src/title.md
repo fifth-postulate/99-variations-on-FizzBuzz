@@ -1,6 +1,6 @@
 # 99 Variations on FizzBuzz
-## Reclaiming Creativity in a AI Age
-You are looking at the guide accompanying the "99 Varations on FizzBuzz"
+## Reclaiming Creativity in an AI Age
+You are looking at the guide accompanying the "99 Variations on FizzBuzz"
 workshop.
 
 This workshop should feel as a playground, where you meet like-minded people,
