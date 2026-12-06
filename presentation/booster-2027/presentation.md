@@ -10,6 +10,13 @@ class: middle, center
 ## Reclaiming Creativity
 
 ---
+layout: true
+name: default
+class: middle, center
+
+.reference[https://fifth-postulate.nl/99-variations-on-FizzBuzz/workshop/]
+
+---
 
 # AI
 
@@ -31,7 +38,7 @@ name: rules
 > * `n` otherwise.
 
 ---
-class: middle, center
+template: default
 
 .tall[![The FizzBuzz Result Notebook](https://fifth-postulate.nl/99-variations-on-FizzBuzz/image/notebook.jpg)]
 
