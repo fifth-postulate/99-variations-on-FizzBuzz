@@ -18,6 +18,10 @@ class: middle, center
 
 ---
 
+#### https://fifth-postulate.nl/99-variations-on-FizzBuzz/workshop/
+
+---
+
 # AI
 
 ---
