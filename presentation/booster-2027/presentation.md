@@ -33,7 +33,8 @@ name: rules
 ---
 class: middle, center
 
-# Notebook
+.tall[![The FizzBuzz Result Notebook](https://fifth-postulate.nl/99-variations-on-FizzBuzz/image/notebook.jpg)]
+
 
 ---
 template: rules
